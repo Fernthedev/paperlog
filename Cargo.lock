@@ -911,7 +911,7 @@ dependencies = [
 [[package]]
 name = "quest_build_helper"
 version = "0.1.0"
-source = "git+https://github.com/QuestPackageManager/quest-hook-rs.git?branch=master#d1ff4673c9208b423684490cbadd9a7f39f58c02"
+source = "git+https://github.com/QuestPackageManager/quest-hook-rs.git?branch=master#e988a628e6584d0178eea3c3e46554ea028e85de"
 dependencies = [
  "cc",
 ]
@@ -1042,7 +1042,7 @@ checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
 [[package]]
 name = "scotland2_rs"
 version = "0.1.0"
-source = "git+https://github.com/QuestPackageManager/scotland2_rs.git?rev=063a8a95ee6fe9f9c830d4da61e0da1c4e8d33fb#063a8a95ee6fe9f9c830d4da61e0da1c4e8d33fb"
+source = "git+https://github.com/QuestPackageManager/scotland2_rs.git?tag=v1.0.0#6a5ab5cdc1b7cdca1a11b9f0ba46d85523efec59"
 dependencies = [
  "bindgen",
  "quest_build_helper",
