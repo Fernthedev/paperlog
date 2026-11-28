@@ -10,7 +10,7 @@ mimalloc = "0.1"
 
 # Statically embed Paper2 in the Scotland2 library.
 paper2 = { path = "../", features = ["logcat", "ffi"] }
-scotland2_rs = { git = "https://github.com/FrozenAlex/scotland2_rs.git", rev = "d8612cdc33ee6aa414b05ee0dedc2e5ebb3b97ef" }
+scotland2_rs = { git = "https://github.com/FrozenAlex/scotland2_rs.git", rev = "451ceb5d209e79049842e4ffd5ec629efb62ed19" }
 
 [lib]
 crate-type = ["cdylib"]
