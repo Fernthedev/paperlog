@@ -911,7 +911,7 @@ dependencies = [
 [[package]]
 name = "quest_build_helper"
 version = "0.1.0"
-source = "git+https://github.com/FrozenAlex/quest-hook-rs.git?rev=ed6f5c2eb48082d7194fea71acf119925be5590e#ed6f5c2eb48082d7194fea71acf119925be5590e"
+source = "git+https://github.com/FrozenAlex/quest-hook-rs.git?rev=436b280591745918b77efdfeb458cf8fed28f45d#436b280591745918b77efdfeb458cf8fed28f45d"
 dependencies = [
  "cc",
 ]
@@ -1042,7 +1042,7 @@ checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
 [[package]]
 name = "scotland2_rs"
 version = "0.1.0"
-source = "git+https://github.com/FrozenAlex/scotland2_rs.git?rev=451ceb5d209e79049842e4ffd5ec629efb62ed19#451ceb5d209e79049842e4ffd5ec629efb62ed19"
+source = "git+https://github.com/FrozenAlex/scotland2_rs.git?rev=cfcda9533affeef0f569bc3773af8eec3ed9f89f#cfcda9533affeef0f569bc3773af8eec3ed9f89f"
 dependencies = [
  "bindgen",
  "quest_build_helper",
