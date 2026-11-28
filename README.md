@@ -25,7 +25,7 @@ By default, Paper will log write all logs in global context (which includes the 
 
 The basics are straightforward: 
 ```cpp
-#include "paper/shared/logger.hpp"
+#include "paper2_scotland2/logger.hpp"
 
 Paper::Logger::fmtLog<Paper::LogLevel::INF>("hi! {}", 5); // hi 5
 Paper::Logger::fmtLog<Paper::LogLevel::WRN>("Another log! {1} name {0}", "foo", "my"); // Another log! my name foo

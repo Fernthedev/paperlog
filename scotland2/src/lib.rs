@@ -1,3 +1,5 @@
+#![cfg(target_os = "android")]
+
 use ctor::ctor;
 use paper2::types::config::LoggerConfig;
 use std::backtrace::Backtrace;

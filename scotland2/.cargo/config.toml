@@ -9,3 +9,6 @@ rustflags = [
     "-C",
     "target-feature=+v8a,+neon,+tagged-globals,-rcpc",
 ]
+
+[env]
+SCOTLAND2_EXTERN_DIR = { value = "../extern", relative = true }

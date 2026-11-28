@@ -1,3 +1,5 @@
 fn main() {
-    cdylib_link_lines::metabuild();
+    if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("android") {
+        cdylib_link_lines::metabuild();
+    }
 }
