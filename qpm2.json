@@ -11,8 +11,7 @@
   "workspace": {
     "scripts": {
       "build": [
-        "cargo ndk --manifest-path ./scotland2/Cargo.toml -t arm64-v8a -o build build --release --locked --config ./scotland2/.cargo/config.toml $0?",
-        "pwsh -NoProfile -File ./scripts/stage-package.ps1"
+        "cargo ndk --manifest-path ./scotland2/Cargo.toml -t arm64-v8a -o build build --release --locked --config ./scotland2/.cargo/config.toml $0?"
       ],
       "copy": [
         "qpm2 s debug",
@@ -61,10 +60,10 @@
     }
   },
   "dependenciesDirectory": "extern",
-  "sharedDirectory": "build/qpm2-export",
+  "sharedDirectory": "shared",
   "compileOptions": {
     "systemIncludes": [
-      "shared/utfcpp/source"
+      "utfcpp/source"
     ]
   }
 }
