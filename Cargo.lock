@@ -1042,7 +1042,7 @@ checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
 [[package]]
 name = "scotland2_rs"
 version = "0.1.0"
-source = "git+https://github.com/FrozenAlex/scotland2_rs.git?rev=063a8a95ee6fe9f9c830d4da61e0da1c4e8d33fb#063a8a95ee6fe9f9c830d4da61e0da1c4e8d33fb"
+source = "git+https://github.com/QuestPackageManager/scotland2_rs.git?rev=063a8a95ee6fe9f9c830d4da61e0da1c4e8d33fb#063a8a95ee6fe9f9c830d4da61e0da1c4e8d33fb"
 dependencies = [
  "bindgen",
  "quest_build_helper",
