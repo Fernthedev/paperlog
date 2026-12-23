@@ -13,4 +13,5 @@ rustflags = [
 [env]
 SCOTLAND2_EXTERN_DIR = { value = "../extern", relative = true }
 # NDK r30 requires a versioned target when bindgen parses the Android headers.
-BINDGEN_EXTRA_CLANG_ARGS_aarch64_linux_android = "--target=aarch64-linux-android21"
+# cargo-ndk 4 sets the underscore form. Bindgen checks the literal target first.
+BINDGEN_EXTRA_CLANG_ARGS_aarch64-linux-android = "--target=aarch64-linux-android21"
