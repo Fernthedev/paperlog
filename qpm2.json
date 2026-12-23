@@ -1,7 +1,7 @@
 {
   "configVersion": "2.0.0",
   "id": "paper2_scotland2",
-  "version": "4.8.0",
+  "version": "4.8.2",
   "additionalData": {
     "description": "Paperlog bootstrapper for the Scotland2 modloader",
     "author": "Fernthedev",
@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "scotland2": {
-      "versionRange": "^0.1.8",
+      "versionRange": "^0.2.0",
       "qmod": "none"
     }
   },
